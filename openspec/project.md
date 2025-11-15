@@ -6,8 +6,8 @@ A statically generated blog application built with Next.js, Markdown, and TypeSc
 
 ## Tech Stack
 
-- **Framework**: Next.js 15.0.2 (App Router) with Turbopack
-- **UI Library**: React 19 RC
+- **Framework**: Next.js 16.0.3 (App Router) with Turbopack
+- **UI Library**: React 19.2.0
 - **Language**: TypeScript 5.5.2 (strict mode enabled)
 - **Styling**: Tailwind CSS 3.4.4 with PostCSS and Autoprefixer
 - **Content Processing**:
@@ -34,7 +34,7 @@ A statically generated blog application built with Next.js, Markdown, and TypeSc
 
 ### Architecture Patterns
 
-- **App Router**: Uses Next.js 15 App Router architecture with `src/app/` directory structure
+- **App Router**: Uses Next.js 16 App Router architecture with `src/app/` directory structure
 - **Static Site Generation (SSG)**: All pages are statically generated at build time
 - **Server Components**: Default to Server Components (no "use client" directives unless needed)
 - **File-based Routing**: Dynamic routes using `[slug]` folder structure (e.g., `src/app/posts/[slug]/page.tsx`)
@@ -82,7 +82,7 @@ A statically generated blog application built with Next.js, Markdown, and TypeSc
 - **Markdown as Source**: Content must be stored as Markdown files (not database or CMS)
 - **Build-time Processing**: All Markdown processing happens at build time, not runtime
 - **Windows Compatibility**: All commands and file paths must be Windows-compatible (Git Bash)
-- **Next.js 15**: Uses App Router conventions (not Pages Router)
+- **Next.js 16**: Uses App Router conventions (not Pages Router)
 - **TypeScript Strict Mode**: All code must pass strict TypeScript checks
 
 ## External Dependencies
