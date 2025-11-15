@@ -1,4 +1,4 @@
-## MODIFIED Requirements
+## ADDED Requirements
 
 ### Requirement: Next.js Framework Version
 The application SHALL use Next.js 16.0.3 as the core framework for static site generation, routing, and React component rendering.
