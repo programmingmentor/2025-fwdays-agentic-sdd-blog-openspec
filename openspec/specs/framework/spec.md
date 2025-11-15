@@ -3,9 +3,7 @@
 ## Purpose
 
 Defines the core framework and technology stack requirements for the application, including Next.js version, React compatibility, and TypeScript configuration standards.
-
 ## Requirements
-
 ### Requirement: Next.js Framework Version
 
 The application SHALL use Next.js 16.0.3 as the core framework for static site generation, routing, and React component rendering.
@@ -34,3 +32,11 @@ The application SHALL use Next.js 16.0.3 as the core framework for static site g
 - **THEN** TypeScript type definitions are updated to compatible versions
 - **AND** all TypeScript compilation errors are resolved
 - **AND** type safety is maintained throughout the application
+
+#### Scenario: Hydration errors prevented
+
+- **WHEN** the application renders with server-side generation
+- **THEN** no React hydration errors occur due to client-side attribute modifications
+- **AND** the `<html>` element uses `suppressHydrationWarning` for attributes modified by client-side scripts
+- **AND** theme switching functionality works correctly without hydration mismatches
+
