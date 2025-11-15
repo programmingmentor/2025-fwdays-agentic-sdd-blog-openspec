@@ -26,3 +26,14 @@ export function getAllPosts(): Post[] {
     .sort((post1, post2) => (post1.date > post2.date ? -1 : 1));
   return posts;
 }
+
+export function searchPosts(query: string, posts: Post[]): Post[] {
+  if (!query.trim()) return [];
+
+  const lowerQuery = query.toLowerCase().trim();
+  return posts.filter(
+    (post) =>
+      post.title.toLowerCase().includes(lowerQuery) ||
+      post.excerpt.toLowerCase().includes(lowerQuery)
+  );
+}
